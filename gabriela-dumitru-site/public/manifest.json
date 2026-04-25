@@ -1,0 +1,17 @@
+{
+  "name": "Gabriela Dumitru — Psiholog & Sexolog",
+  "short_name": "Gabriela Dumitru",
+  "description": "Intimitate fără tabuuri. Minte liberă. Viață autentică.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#F5EDE4",
+  "lang": "ro",
+  "icons": [
+    {
+      "src": "/icon",
+      "sizes": "32x32",
+      "type": "image/png"
+    }
+  ]
+}
